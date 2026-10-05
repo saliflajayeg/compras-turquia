@@ -1,0 +1,8 @@
+_raw/cache/
+_raw/raw.json
+img/p/
+__pycache__/
+_raw/*
+!_raw/scrape.py
+!_raw/clean.py
+!_raw/build.py
