@@ -22,8 +22,8 @@ window.CONFIG = {
   ANTICIPO: "50 %",
 
   // Número de WhatsApp que recibe los pedidos (sin + ni espacios).
-  WHATSAPP: "905466175501",
-  WHATSAPP_VISIBLE: "+90 546 617 55 01",
+  WHATSAPP: "240555901453",
+  WHATSAPP_VISIBLE: "+240 555 90 14 53",
 
   // Plazo aproximado de entrega en Malabo.
   PLAZO: "2–4 semanas",
